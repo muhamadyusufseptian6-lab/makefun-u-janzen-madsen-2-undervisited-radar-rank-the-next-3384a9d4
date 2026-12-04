@@ -41,3 +41,28 @@ breakouts). The brief example scores 1.000.
 [![reward](https://make.fun/badge/u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4/muhamadyusufseptian6-lab/makefun-u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4/reward.svg)](https://make.fun/bounty/u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4)
 
 Referral code: 515temp1
+
+## Practice scores
+
+Kit checker on the 13 public examples (bar 0.4):
+
+| Example | Score |
+|---|---|
+| ex1 | 1.00 |
+| p01 | 0.15 |
+| p02 | 0.15 |
+| p03 | 0.47 |
+| p04 | 0.17 |
+| p05 | 0.42 |
+| p06 | 0.48 |
+| p07 | 0.37 |
+| p08 | 0.76 |
+| p09 | 0.61 |
+| p10 | 1.00 |
+| p11 | 1.00 |
+| p12 | 1.00 |
+
+Mean 0.55 across the 12 practice snapshots; 8 of 12 at or above the 0.4
+bar. Quiet weeks score ~0.15 by design (only 2–5 breakouts, 1–2 of them
+flat at the snapshot). Runs are deterministic and each case completes in
+under 0.5 s.
